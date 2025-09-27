@@ -2,7 +2,7 @@
 
 ## Two player Tic-Tac-Toe game. The users can click to place their X or O and if they win the program will mention their win in the DOM.
 
-![](image/TTT-project.png)
+![](images/TTT-project.png)
 
 ### Tech Used:
 

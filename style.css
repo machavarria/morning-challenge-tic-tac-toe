@@ -18,7 +18,7 @@ body{
 
 #gameBoard {
     width: 50%;
-    height: 50%;
+    height: 70%;
     border: 1px solid black;
     display: flex;
     flex-wrap: wrap;
@@ -35,4 +35,8 @@ body{
     justify-content: center;
     align-items: center;
     font-size: 5rem;
+}
+
+#playerTurn{
+    font-size: 2rem;
 }
